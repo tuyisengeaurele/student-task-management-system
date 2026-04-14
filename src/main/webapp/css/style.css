@@ -1,0 +1,181 @@
+/* =============================================================
+   Student Task Management System — Global Stylesheet
+   ============================================================= */
+
+/* Reset & Base */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f2f5;
+    color: #333;
+    line-height: 1.5;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* ----- Layout Container ----- */
+.container {
+    width: 520px;
+    margin: 50px auto;
+    background: #fff;
+    padding: 35px;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.container-wide {
+    width: 90%;
+    max-width: 1000px;
+    margin: 40px auto;
+    background: #fff;
+    padding: 35px;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* ----- Headings ----- */
+h1, h2, h3 {
+    color: #0f3460;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+/* ----- Forms ----- */
+label {
+    display: block;
+    margin-bottom: 4px;
+    color: #555;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+input[type=text],
+input[type=email],
+input[type=password],
+input[type=datetime-local],
+textarea,
+select {
+    width: 100%;
+    padding: 10px 12px;
+    margin-bottom: 18px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+    transition: border-color 0.2s;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    outline: none;
+    border-color: #0f3460;
+}
+
+textarea {
+    resize: vertical;
+    height: 100px;
+}
+
+/* ----- Buttons ----- */
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: bold;
+    color: #fff;
+    transition: background 0.2s;
+}
+
+.btn-primary  { background: #0f3460; }
+.btn-primary:hover  { background: #0c2a4f; }
+
+.btn-success  { background: #28a745; }
+.btn-success:hover  { background: #218838; }
+
+.btn-danger   { background: #dc3545; }
+.btn-danger:hover   { background: #c82333; }
+
+.btn-secondary { background: #6c757d; }
+.btn-secondary:hover { background: #5a6268; }
+
+.btn-sm { padding: 6px 14px; font-size: 0.85rem; }
+
+/* ----- Alert Banners ----- */
+.alert {
+    padding: 10px 14px;
+    border-radius: 6px;
+    margin-bottom: 18px;
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+.alert-success { background: #d4edda; color: #155724; }
+.alert-error   { background: #f8d7da; color: #721c24; }
+.alert-info    { background: #d1ecf1; color: #0c5460; }
+
+/* ----- Navbar ----- */
+.navbar {
+    background: #0f3460;
+    padding: 14px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navbar-brand {
+    color: #fff;
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+.navbar-links a {
+    color: #cdd9ea;
+    margin-left: 20px;
+    font-size: 0.95rem;
+    transition: color 0.2s;
+}
+
+.navbar-links a:hover { color: #fff; }
+
+/* ----- Tables ----- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 16px;
+    font-size: 0.9rem;
+}
+
+thead th {
+    background: #0f3460;
+    color: #fff;
+    padding: 10px 14px;
+    text-align: left;
+}
+
+tbody tr:nth-child(even) { background: #f8f9fa; }
+
+tbody td {
+    padding: 10px 14px;
+    border-bottom: 1px solid #dee2e6;
+    vertical-align: middle;
+}
+
+/* ----- Utility ----- */
+.text-center { text-align: center; }
+.mt-16 { margin-top: 16px; }
+.mt-24 { margin-top: 24px; }
+.text-muted { color: #6c757d; font-size: 0.85rem; }
