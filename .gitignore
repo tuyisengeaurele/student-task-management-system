@@ -1,0 +1,44 @@
+# Maven build output
+target/
+*.class
+
+# Eclipse IDE
+.classpath
+.project
+.settings/
+bin/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# NetBeans
+nbproject/
+build/
+dist/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Log files
+*.log
+logs/
+
+# WAR / JAR files
+*.war
+*.jar
+*.ear
+
+# Spring Boot
+HELP.md
+spring-shell.log
