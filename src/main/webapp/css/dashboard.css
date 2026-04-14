@@ -1,0 +1,158 @@
+/* =============================================================
+   Student Task Management System — Dashboard Stylesheet
+   ============================================================= */
+
+/* ----- Page Header ----- */
+.page-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.page-header h2 {
+    text-align: left;
+    margin-bottom: 0;
+    font-size: 1.4rem;
+}
+
+/* ----- Filter Bar ----- */
+.filter-bar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    background: #f8f9fa;
+    padding: 14px 18px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.filter-bar label {
+    margin-bottom: 0;
+    font-size: 0.85rem;
+    color: #555;
+    font-weight: bold;
+}
+
+.filter-bar select {
+    width: auto;
+    padding: 7px 10px;
+    margin-bottom: 0;
+    font-size: 0.9rem;
+}
+
+/* ----- Task Cards / Table ----- */
+.task-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+}
+
+.task-table thead th {
+    background: #0f3460;
+    color: #fff;
+    padding: 11px 14px;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.task-table tbody tr {
+    transition: background 0.15s;
+}
+
+.task-table tbody tr:hover {
+    background: #eef2f7;
+}
+
+.task-table tbody td {
+    padding: 11px 14px;
+    border-bottom: 1px solid #dee2e6;
+    vertical-align: middle;
+}
+
+/* ----- Priority Badges ----- */
+.badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+}
+
+.badge-high    { background: #f8d7da; color: #721c24; }
+.badge-medium  { background: #fff3cd; color: #856404; }
+.badge-low     { background: #d4edda; color: #155724; }
+
+/* ----- Status Badges ----- */
+.badge-pending   { background: #fde8c8; color: #8a4d00; }
+.badge-completed { background: #d1f0db; color: #145a32; }
+
+/* ----- Action Links ----- */
+.actions a,
+.actions form {
+    display: inline;
+}
+
+.actions a {
+    margin-right: 6px;
+    font-size: 0.85rem;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-weight: bold;
+    color: #fff;
+}
+
+.action-edit     { background: #0f3460; }
+.action-edit:hover    { background: #0c2a4f; }
+
+.action-complete { background: #28a745; }
+.action-complete:hover { background: #218838; }
+
+.action-delete   { background: #dc3545; }
+.action-delete:hover  { background: #c82333; }
+
+/* ----- Empty State ----- */
+.empty-state {
+    text-align: center;
+    padding: 50px 20px;
+    color: #6c757d;
+}
+
+.empty-state p {
+    font-size: 1rem;
+    margin-bottom: 16px;
+}
+
+/* ----- Stats Row (advisor summary) ----- */
+.stats-row {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom: 24px;
+}
+
+.stat-card {
+    flex: 1;
+    min-width: 140px;
+    background: #f0f4ff;
+    border-radius: 8px;
+    padding: 18px 20px;
+    text-align: center;
+}
+
+.stat-card .stat-value {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #0f3460;
+}
+
+.stat-card .stat-label {
+    font-size: 0.8rem;
+    color: #555;
+    margin-top: 4px;
+}
